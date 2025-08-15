@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[Your Name] — Freelance Designer</title>
+  <meta name="description" content="Freelance designer portfolio: flyers, posters, logos, branding, mockups, video editing, banners, infographics, presentations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 18-8-4-8 4 8-18z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>[Your Name]</span>
+      </a>
+      <nav class="menu">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--primary">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero reveal">
+    <div class="container hero__wrap">
+      <div class="hero__text">
+        <p class="pill">Freelance Designer & Video Editor</p>
+        <h1>Designs that speak <span class="gradient">louder than words</span></h1>
+        <p class="sub">I help brands and individuals bring their vision to life with impactful visuals — from logos & branding to flyers, posters, mockups and video.</p>
+        <div class="hero__cta">
+          <a href="#work" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--ghost">Contact Me</a>
+        </div>
+        <ul class="hero__badges">
+          <li>Client-focused</li>
+          <li>Original designs</li>
+          <li>On‑time delivery</li>
+        </ul>
+      </div>
+      <div class="hero__image card">
+        <img src="assets/img/hero-placeholder.jpg" alt="Designer workspace" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section reveal" id="services">
+    <div class="container">
+      <h2 class="section__title">What I Offer</h2>
+      <p class="section__sub">Creative solutions across print and digital to elevate your brand and communicate clearly.</p>
+      <div class="grid grid--3">
+        <div class="card service">
+          <h3>Flyers & Posters</h3>
+          <p>Eye‑catching designs for events, promotions and announcements.</p>
+        </div>
+        <div class="card service">
+          <h3>Business Cards</h3>
+          <p>Professional, memorable first impressions.</p>
+        </div>
+        <div class="card service">
+          <h3>Logos & Branding</h3>
+          <p>Distinct brand identities that reflect your values and voice.</p>
+        </div>
+        <div class="card service">
+          <h3>Mockups</h3>
+          <p>Realistic previews to showcase designs in context.</p>
+        </div>
+        <div class="card service">
+          <h3>Video Editing</h3>
+          <p>Polished, engaging edits for social, ads and campaigns.</p>
+        </div>
+        <div class="card service">
+          <h3>Banners & Infographics</h3>
+          <p>Clear, creative visuals for web and print.</p>
+        </div>
+        <div class="card service">
+          <h3>Presentations</h3>
+          <p>Compelling slide decks that tell your story.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="section reveal" id="mission-vision">
+    <div class="container grid grid--2">
+      <div class="card">
+        <h3>My Mission</h3>
+        <p>To help brands and individuals communicate their vision through creative, impactful and professional design that inspires trust and drives results.</p>
+      </div>
+      <div class="card">
+        <h3>My Vision</h3>
+        <p>To be a trusted creative partner known for innovative, timeless design solutions across the globe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section reveal" id="work">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Recent Work</h2>
+        <div class="filters">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="logo">Logos</button>
+          <button class="chip" data-filter="flyer">Flyers</button>
+          <button class="chip" data-filter="poster">Posters</button>
+          <button class="chip" data-filter="card">Business Cards</button>
+          <button class="chip" data-filter="banner">Banners</button>
+          <button class="chip" data-filter="infographic">Infographics</button>
+          <button class="chip" data-filter="presentation">Presentations</button>
+          <button class="chip" data-filter="mockup">Mockups</button>
+          <button class="chip" data-filter="video">Video</button>
+        </div>
+      </div>
+      <div class="grid grid--3 gallery" id="gallery">
+        <!-- Project cards (swap images/titles as you like) -->
+        <a class="card project" data-tag="flyer" href="#" aria-label="Bold Event Flyer">
+          <img src="assets/img/p1.jpg" alt="Bold Event Flyer" />
+          <div class="project__meta"><h4>Bold Event Flyer</h4><span>Flyer</span></div>
+        </a>
+        <a class="card project" data-tag="logo" href="#" aria-label="Minimalist Logo Set">
+          <img src="assets/img/p2.jpg" alt="Minimalist Logo Set" />
+          <div class="project__meta"><h4>Minimalist Logo Set</h4><span>Logo</span></div>
+        </a>
+        <a class="card project" data-tag="card" href="#" aria-label="Professional Business Card">
+          <img src="assets/img/p3.jpg" alt="Professional Business Card" />
+          <div class="project__meta"><h4>Professional Business Card</h4><span>Business Card</span></div>
+        </a>
+        <a class="card project" data-tag="presentation" href="#" aria-label="Corporate Deck">
+          <img src="assets/img/p4.jpg" alt="Corporate Presentation Deck" />
+          <div class="project__meta"><h4>Corporate Presentation Deck</h4><span>Presentation</span></div>
+        </a>
+        <a class="card project" data-tag="poster" href="#" aria-label="Campaign Poster Series">
+          <img src="assets/img/p5.jpg" alt="Campaign Poster Series" />
+          <div class="project__meta"><h4>Campaign Poster Series</h4><span>Poster</span></div>
+        </a>
+        <a class="card project" data-tag="banner" href="#" aria-label="Brand Banner Kit">
+          <img src="assets/img/p6.jpg" alt="Brand Banner Kit" />
+          <div class="project__meta"><h4>Brand Banner Kit</h4><span>Banner</span></div>
+        </a>
+        <a class="card project" data-tag="infographic" href="#" aria-label="Tech Infographic">
+          <img src="assets/img/p7.jpg" alt="Tech Infographic" />
+          <div class="project__meta"><h4>Tech Infographic</h4><span>Infographic</span></div>
+        </a>
+        <a class="card project" data-tag="mockup" href="#" aria-label="iPhone UI Mockups">
+          <img src="assets/img/p8.jpg" alt="iPhone UI Mockups" />
+          <div class="project__meta"><h4>iPhone UI Mockups</h4><span>Mockup</span></div>
+        </a>
+        <a class="card project" data-tag="video" href="#" aria-label="Short Promo Edit">
+          <img src="assets/img/p9.jpg" alt="Short Promo Edit" />
+          <div class="project__meta"><h4>Short Promo Edit</h4><span>Video</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section reveal" id="about">
+    <div class="container about">
+      <div>
+        <h2 class="section__title">About Me</h2>
+        <p class="lead">I’m a creative, detail‑driven designer blending strategy and artistry to craft visuals that work. From sleek business cards and memorable logos to dynamic videos and presentation decks, I build assets that leave a lasting impression.</p>
+        <div class="stats">
+          <div class="stat card"><div class="stat__num">5+</div><div class="stat__label">Design categories</div></div>
+          <div class="stat card"><div class="stat__num">100%</div><div class="stat__label">Client‑focused</div></div>
+          <div class="stat card"><div class="stat__num">On‑time</div><div class="stat__label">Reliable delivery</div></div>
+        </div>
+      </div>
+      <div class="card about__note">
+        <h3>How I Work</h3>
+        <p>Brief → Concept → Feedback → Refine → Deliver. Clear communication, fast iterations, and files ready for print and digital.</p>
+        <h3>Tools</h3>
+        <p>Adobe Suite, Figma, DaVinci/Premiere, After Effects, plus mockup generators and brand systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section reveal" id="contact">
+    <div class="container contact">
+      <div>
+        <h2 class="section__title">Let’s Work Together</h2>
+        <p class="section__sub">Ready to bring your ideas to life? Tell me about your project and I’ll reply with next steps.</p>
+        <ul class="contact__list">
+          <li><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li><strong>Phone/WhatsApp:</strong> <a href="tel:+0000000000">+00 000 0000</a></li>
+          <li><strong>Instagram:</strong> <a href="#" target="_blank" rel="noreferrer">@yourhandle</a></li>
+          <li><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><strong>Website:</strong> <a href="#" target="_blank" rel="noreferrer">your-website.com</a></li>
+          <li><strong>Location:</strong> Your City, Country</li>
+        </ul>
+      </div>
+      <form class="card form" onsubmit="return false;">
+        <label>Name<input type="text" placeholder="Your full name" required></label>
+        <label>Email<input type="email" placeholder="you@example.com" required></label>
+        <label>Project Details<textarea rows="5" placeholder="Tell me about your goals, timeline and budget" required></textarea></label>
+        <button class="btn btn--primary" type="submit">Send Inquiry</button>
+        <p class="hint">This form is static for demo. Connect to Formspree, Tally, or Google Forms for live submissions.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> [Your Name]. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
